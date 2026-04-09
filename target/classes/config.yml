@@ -1,0 +1,139 @@
+dungeons:
+  world: world
+
+gameplay:
+  solo-visual-mode: true
+  auto-chain-delay-seconds: 4
+  virtual-ore-respawn-seconds: 6
+  generator-cooldown-ms: 2200
+
+messages:
+  join-welcome: true
+
+ranks:
+  recruit:
+    level: 1
+    display: "&7[Recruit]"
+  adventurer:
+    level: 15
+    display: "&a[Adventurer]"
+  slayer:
+    level: 35
+    display: "&b[Slayer]"
+  champion:
+    level: 60
+    display: "&6[Champion]"
+  mythic:
+    level: 90
+    display: "&d[Mythic]"
+  immortal:
+    level: 120
+    display: "&5[Immortal]"
+
+display:
+  update-ticks: 20
+  scoreboard:
+    enabled: true
+    title-frames:
+      - "&b&lDungeonProgression"
+      - "&d&lDungeonProgression"
+      - "&6&lDungeonProgression"
+    lines:
+      - "&7%player_name%"
+      - "&7Rank: %dp_rank%"
+      - "&7Level: &e%dp_level%"
+      - "&7Shards: &b%dp_shards%"
+      - "&7Money: &a$%dp_money%"
+      - "&7BP Tier: &d%dp_battlepass_tier%"
+      - "&7Online: &f%dp_online%"
+      - "&8play.example.net"
+  tab:
+    enabled: true
+    header-frames:
+      - "&b&lDungeonProgression\n&7Rank: %dp_rank%"
+      - "&d&lDungeonProgression\n&7Rank: %dp_rank%"
+      - "&6&lDungeonProgression\n&7Rank: %dp_rank%"
+    footer-frames:
+      - "&7Shards: &b%dp_shards% &8| &7Money: &a$%dp_money%"
+      - "&7BattlePass Tier: &d%dp_battlepass_tier%"
+      - "&7Use &e/dungeon &7to play"
+
+broadcast:
+  enabled: true
+  interval-seconds: 90
+  messages:
+    - "&8[&bDungeon&8] &7Use &e/dungeon &7for the animated dungeon GUI."
+    - "&8[&bDungeon&8] &7Use &e/shop &7to buy tags, enchants, and multipliers."
+    - "&8[&bDungeon&8] &7Use &e/battlepass &7to track mission rewards."
+    - "&8[&bDungeon&8] &7Auto-chain your grind with &e/dungeon autochain&7."
+
+battlepass:
+  tier-xp: 220
+  max-tier: 100
+  xp:
+    kill: 6
+    mine: 5
+    generator: 8
+    dungeon-complete: 60
+  rewards:
+    shards-per-tier: 10
+    money-per-tier: 150.0
+    player-xp-per-tier: 250
+
+economy:
+  shards:
+    ore-reward: 1
+    generator-charge-reward: 1
+
+shop:
+  multipliers:
+    xp-step: 0.10
+    damage-step: 0.07
+    xp-base-shards: 40
+    xp-shards-per-level: 15
+    xp-base-money: 300.0
+    xp-money-per-level: 175.0
+    damage-base-shards: 50
+    damage-shards-per-level: 18
+    damage-base-money: 450.0
+    damage-money-per-level: 220.0
+  tags:
+    none:
+      display: "&7[NoTag]"
+      material: PAPER
+      cost-shards: 0
+      cost-money: 0.0
+    miner:
+      display: "&6[Miner]"
+      material: IRON_PICKAXE
+      cost-shards: 15
+      cost-money: 120.0
+    slayer:
+      display: "&c[Slayer]"
+      material: IRON_SWORD
+      cost-shards: 25
+      cost-money: 220.0
+    nexus:
+      display: "&d[Nexus]"
+      material: ENDER_EYE
+      cost-shards: 40
+      cost-money: 480.0
+    emperor:
+      display: "&5[Emperor]"
+      material: NETHER_STAR
+      cost-shards: 80
+      cost-money: 1200.0
+
+gui:
+  dungeon:
+    title: "&8Dungeon Selector"
+    rows: 6
+    rank-slot: 4
+  shop:
+    title: "&8Dungeon Shop"
+    tag-title: "&8Tag Shop"
+    multiplier-title: "&8Multiplier Shop"
+    enchant-title: "&8Enchant Shop"
+    utility-title: "&8Utility Shop"
+  battlepass:
+    title: "&8BattlePass"

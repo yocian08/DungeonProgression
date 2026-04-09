@@ -1,0 +1,42 @@
+name: DungeonProgression
+version: 1.1.0
+main: com.dungeonprogression.DungeonProgression
+description: RPG dungeon progression plugin with loot, levels, and leaderboards
+api-version: "1.21"
+authors: [CustomServer]
+
+commands:
+  dungeon:
+    description: Access the dungeon system
+    usage: /dungeon [menu|list|start|info|tasks|autochain|shop|battlepass|leave]
+    aliases: [d, dg]
+  progression:
+    description: View your character progression and stats
+    usage: /progression
+    aliases: [stats, level, progress]
+  leaderboard:
+    description: View dungeon completion leaderboards
+    usage: /leaderboard [dungeon_name]
+    aliases: [lb, top, rankings]
+  dungeonhelp:
+    description: Get help with the dungeon system
+    usage: /dungeonhelp
+    aliases: [dphelp]
+  shop:
+    description: Open the main shop menu
+    usage: /shop
+    aliases: [store]
+  battlepass:
+    description: Open the battlepass menu
+    usage: /battlepass
+    aliases: [bp, pass]
+
+softdepend: [Vault, PlaceholderAPI]
+
+permissions:
+  dungeonprogression.play:
+    description: Allow players to use dungeons
+    default: true
+  dungeonprogression.admin:
+    description: Administrator access
+    default: op
